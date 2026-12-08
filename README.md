@@ -1,5 +1,5 @@
 Amazon India Sales Dashboard
-*Student:* [your name] | *Tool used:* [Excel / Power BI]
+*Student:* Ch kavitha | *Tool used:* Excel 
 ## 1. Project overview
 This project focuses on analysing Amazon India sales data to understand overall sales performance, profitability, customer orders and business trends. 
  The dashboard helps identify top-performing categories, products, states and payment methods to support better business
